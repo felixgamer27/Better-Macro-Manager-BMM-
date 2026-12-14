@@ -77,4 +77,17 @@
     "version": "1.1",
     "versionCode": 1010000
   }
+  "volmap": {
+    "author": "Watashi, Felixgamer27",
+    "category": "utilities",
+    "desc": "Community Pattern Trigger Engine",
+    "info": "https://github.com/felixgamer27/Better-VolMap",
+    "license": "none",
+    "link": "https://raw.githubusercontent.com/felixgamer27/Better-VolMap/refs/heads/main/Better_VolMap_-_Engine_4.0.macro",
+    "name": "Better VolMap",
+    "package": "volmap",
+    "type": "macro",
+    "version": "4.0",
+    "versionCode": 4000000
+  }
 }
