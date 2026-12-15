@@ -89,5 +89,18 @@
     "type": "macro",
     "version": "4.0",
     "versionCode": 4000000
+  },
+  "bvolmap-flashlight": {
+    "author": "Watashi, Felixgamer27",
+    "category": "VolMap plugin",
+    "desc": "Easily enable and disable the flashlight using VolMap",
+    "info": "https://github.com/felixgamer27/Better-VolMap",
+    "license": "none",
+    "link": "https://raw.githubusercontent.com/felixgamer27/Better-VolMap/refs/heads/main/plugins/BVolMap_-_Flashlight.macro",
+    "name": "BVolMap - Flashlight",
+    "package": "bvolmap-flashlight",
+    "type": "macro",
+    "version": "2.0",
+    "versionCode": 2000000
   }
 }
